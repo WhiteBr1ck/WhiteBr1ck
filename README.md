@@ -7,6 +7,7 @@
     <a href="https://www.whitebr1ck.com">site</a> &nbsp;/&nbsp;
     <a href="https://tools.whitebr1ck.com">tools</a> &nbsp;/&nbsp;
     <a href="https://space.bilibili.com/3493114098485775">bilibili</a> &nbsp;/&nbsp;
+    <a href="https://x.com/whitebr1ck">x</a> &nbsp;/&nbsp;
     <a href="mailto:contact@whitebr1ck.com">email</a>
   </samp>
 </p>

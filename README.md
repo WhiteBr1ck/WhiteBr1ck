@@ -1,12 +1,20 @@
-### Projects
+<p align="center">
+  <img src="./assets/banner-bocchi.webp" alt="Bocchi the Rock" width="100%" />
+</p>
 
-| Repository | Description |
-| --- | --- |
-| [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Antigravity 2.0 原生界面增强插件 |
-| [HDRScreenMirror](https://github.com/WhiteBr1ck/HDRScreenMirror) | Windows HDR 屏幕复制与画面分析工具 |
-| [EDIDReader](https://github.com/WhiteBr1ck/EDIDReader) | Windows EDID 读取与可视化工具 |
-| [koishi-plugin-twitter-fetcher](https://github.com/WhiteBr1ck/koishi-plugin-twitter-fetcher) | Koishi Twitter/X 链接解析与聚合插件 |
+<p align="center">
+  <samp>
+    <a href="https://www.whitebr1ck.com">site</a> &nbsp;/&nbsp;
+    <a href="https://tools.whitebr1ck.com">tools</a> &nbsp;/&nbsp;
+    <a href="https://space.bilibili.com/3493114098485775">bilibili</a> &nbsp;/&nbsp;
+    <a href="mailto:contact@whitebr1ck.com">email</a>
+  </samp>
+</p>
 
----
-
-[站点](https://www.whitebr1ck.com) / [工具](https://tools.whitebr1ck.com) / [Bilibili](https://space.bilibili.com/3493114098485775) / [contact@whitebr1ck.com](mailto:contact@whitebr1ck.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WhiteBr1ck/WhiteBr1ck/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WhiteBr1ck/WhiteBr1ck/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/WhiteBr1ck/WhiteBr1ck/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
